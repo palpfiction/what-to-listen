@@ -2,6 +2,7 @@
     import Footer from "./Footer.svelte";
     import Form from "./Form.svelte";
     import Header from "./Header.svelte";
+    import MigrationNotice from "./MigrationNotice.svelte";
     import Result from "./Result.svelte";
     import { slide } from "svelte/transition";
     import { appState } from "./Stores";
@@ -13,6 +14,7 @@
     }
 </style>
 
+<MigrationNotice />
 <Header />
 <main>
     {#if $appState.formSent}
