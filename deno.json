@@ -1,0 +1,9 @@
+{
+  "deploy": {
+    "runtime": {
+      "type": "static",
+      "cwd": "./public",
+      "spa": true
+    }
+  }
+}
